@@ -1,5 +1,7 @@
 <div align="center">
-
+    
+>**This repository is preserved for historical interest and is no longer actively maintained.**
+    
 <h1> Implicit Language Models are RNNs</h1>  
 <h3>Balancing Parallelization and Expressivity</h3>
 
